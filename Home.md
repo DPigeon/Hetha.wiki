@@ -14,5 +14,6 @@
 - Joystick Controller
 - Arduino Uno Board
 - Buzzer
+- PushButton
 
 ![demo](https://raw.githubusercontent.com/DPigeon/Hetha/master/docs/VisualRepresentation.jpg)
