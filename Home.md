@@ -15,5 +15,6 @@
 - Arduino Uno Board
 - Buzzer
 - PushButton
+- 10K Resistor in between negative pin to ground of the button
 
 ![demo](https://raw.githubusercontent.com/DPigeon/Hetha/master/docs/VisualRepresentation.jpg)
