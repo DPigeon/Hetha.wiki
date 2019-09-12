@@ -17,7 +17,7 @@
 - PushButton
 - 10K Resistor in between negative pin to ground of the button
 
-[Gameplay Video](https://github.com/DPigeon/Hetha/wiki/Gameplay-Video)
+[Gameplay Video](https://github.com/DPigeon/Hetha/blob/master/docs/videos/Gameplay.mp4?raw=true)
 
 **Setup:**
 
