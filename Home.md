@@ -21,4 +21,4 @@
 
 [Gameplay Video](https://github.com/DPigeon/Hetha/blob/master/docs/videos/Gameplay.mp4?raw=true)
 
-[Setup Pictures](http://)
+[Setup Pictures](https://github.com/DPigeon/Hetha/wiki/Setup-Pictures)
