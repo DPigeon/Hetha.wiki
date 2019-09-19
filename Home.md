@@ -21,14 +21,4 @@
 
 [Gameplay Video](https://github.com/DPigeon/Hetha/blob/master/docs/videos/Gameplay.mp4?raw=true)
 
-**Setup:**
-
-![demo](https://raw.githubusercontent.com/DPigeon/Hetha/master/docs/pictures/VisualRepresentation.jpg)
-
-**Board:**
-
-![board](https://raw.githubusercontent.com/DPigeon/Hetha/master/docs/pictures/Board.jpg)
-
-**Microcontroller:**
-
-![microcontroller](https://raw.githubusercontent.com/DPigeon/Hetha/master/docs/pictures/Microcontroller.jpg)
+[Setup Pictures](http://)
